@@ -3,18 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script>
-    // 首页默认直达天书：在任何 2D 内容渲染前同步跳走，避免闪一下平面页。
-    // 逃生口：?view=2d（平面视图链接）、移动端/低配/无 WebGL 回落、爬虫（保索引）。
-    (function () {
-      var stay = /[?&]view=2d/.test(location.search) ||
-                 /[?&]from=(mobile|lowend|nowebgl)/.test(location.search) ||
-                 /bot|crawler|spider|slurp/i.test(navigator.userAgent);
-      if (stay) return;
-      try { localStorage.setItem('jgViewPref', '3d'); } catch (e) {}
-      location.replace('library.html?from=home');
-    })();
-  </script>
   <title>集思阁</title>
   <meta name="description" content="集思阁 - 精选 AI 工具、运维监控、开发设计、影音视频、网盘资源等 200+ 优质网站导航，涵盖 ChatGPT、GitHub、哔哩哔哩等实用站点，网址一键直达。">
   <meta name="keywords" content="集思阁,网址导航,网址大全,AI工具,人工智能,ChatGPT,ChatGLM,运维监控,安全工具,开发设计,影音视频,网盘资源,实用网站,好用的网站">
