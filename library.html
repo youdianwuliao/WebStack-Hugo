@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>集思阁 · 天书</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <style>
@@ -78,8 +78,10 @@
 
   /* 分类直达栏：默认一排极淡小字，鼠标靠近才亮，保持宇宙的完整感 */
   #catrail { position: fixed; left: 50%; bottom: 12px; transform: translateX(-50%); z-index: 6;
-    display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; max-width: 94vw;
+    display: flex; flex-wrap: nowrap; justify-content: flex-start; gap: 16px; max-width: 94vw;
+    overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
     opacity: 0; pointer-events: none; transition: opacity .6s; }
+  #catrail::-webkit-scrollbar { display: none; }
   #catrail.show { opacity: .34; pointer-events: auto; }
   #catrail.show:hover { opacity: 1; }
   .cr-chip { padding: 1px 0; font-size: 10px; letter-spacing: .16em; color: rgba(233,220,195,.7);
@@ -303,7 +305,7 @@
       }
       // /assets/* 是 7 天长缓存且同名覆盖不会让 CDN 失效，主模块必须带版本号做 cache busting
       var s = document.createElement('script');
-      s.type = 'module'; s.src = 'assets/js/library.js?v=122';
+      s.type = 'module'; s.src = 'assets/js/library.js?v=123';
       document.body.appendChild(s);
     })();
   </script>

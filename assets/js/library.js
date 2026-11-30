@@ -101,7 +101,7 @@ function clipText(s, n) {
 }
 // 文字贴图统一高倍超采样绘制，再以线性过滤采样（禁用 mipmap），
 // 避免 3D 中文字因贴图分辨率不足 / mipmap 缩糊而发虚。
-const ICON_SS = LOW_END ? 1 : 1.5, TEXT_SS = LOW_END ? 1.5 : 2, CARD_SS = LOW_END ? 2 : 3;
+const ICON_SS = LOW_END ? 1 : 1.5, TEXT_SS = LOW_END ? 1.5 : 2, CARD_SS = 2;
 function finishTex(c, aspect) {
   const t = new THREE.CanvasTexture(c);
   t.colorSpace = THREE.SRGBColorSpace;
@@ -1984,6 +1984,7 @@ const anchorProj = new THREE.Vector3();
 function updateAnchors() {
   if (!entered) return;
   const show = !searchOpen && !helpOpen;
+  const items = [];
   for (let ci = 0; ci < clusterInfo.length; ci++) {
     const c = clusterInfo[ci];
     if (!c.anchorEl) continue;
@@ -2002,11 +2003,32 @@ function updateAnchors() {
         if (x > window.innerWidth - 62) { x = window.innerWidth - 62; clamped = true; }
         if (y < 92) { y = 92; clamped = true; }
         if (y > window.innerHeight - 92) { y = window.innerHeight - 92; clamped = true; }
+        if (!c.anchorW) {
+          c.anchorW = c.anchorEl.offsetWidth || 80;
+          c.anchorH = c.anchorEl.offsetHeight || 20;
+        }
       }
     }
-    c.anchorEl.style.opacity = ok ? (clamped ? '0.32' : '0.72') : '0';
-    c.anchorEl.style.pointerEvents = ok ? 'auto' : 'none';
-    if (ok) { c.anchorEl.style.left = x + 'px'; c.anchorEl.style.top = y + 'px'; }
+    items.push({ c, x, y, ok, clamped, dist: camera.position.distanceToSquared(c.center) });
+  }
+  // 屏幕空间避让：中心标签优先、近处优先，重叠的远处标签淡出，避免文字糊成一团
+  items.sort((a, b) => (a.clamped ? 1 : 0) - (b.clamped ? 1 : 0) || a.dist - b.dist);
+  const placed = [];
+  for (let i = 0; i < items.length; i++) {
+    const it = items[i];
+    let visible = it.ok;
+    if (visible) {
+      const w = it.c.anchorW || 80, h = it.c.anchorH || 20;
+      const r = { l: it.x - w / 2 - 5, r: it.x + w / 2 + 5, t: it.y - h / 2 - 4, b: it.y + h / 2 + 4 };
+      if (placed.some(q => !(r.r < q.l || r.l > q.r || r.b < q.t || r.t > q.b))) visible = false;
+      else placed.push(r);
+    }
+    it.c.anchorEl.style.opacity = visible ? (it.clamped ? '0.32' : '0.72') : '0';
+    it.c.anchorEl.style.pointerEvents = visible ? 'auto' : 'none';
+    if (visible) {
+      it.c.anchorEl.style.left = it.x + 'px';
+      it.c.anchorEl.style.top = it.y + 'px';
+    }
   }
 }
 

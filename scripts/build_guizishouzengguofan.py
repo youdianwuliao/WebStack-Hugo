@@ -44,10 +44,14 @@ EXTRA_CSS = """
         .chapter-item { padding: 11px 13px; }
         .chapter-item .ch-sub { display: block; font-size: 11px; opacity: .68; margin-top: 3px; }
         .src-note { text-align: center; padding: 4px 0 16px; font-size: 12px; color: #64748b; }
+        .src-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+        .src-note a:hover { color: #33556b; }
         @media (prefers-color-scheme: dark) {
+            html:not([data-theme="light"]) .src-note a:hover { color: #b08a4a; }
             html:not([data-theme="light"]) .src-note { color: #94a3b8; }
         }
         html[data-theme="dark"] .src-note { color: #94a3b8; }
+        html[data-theme="dark"] .src-note a:hover { color: #b08a4a; }
         @media (max-width: 640px) {
             .header-title { font-size: 1.32rem; gap: 8px; }
             .header-title svg { width: 24px; height: 24px; flex: none; }
@@ -136,7 +140,7 @@ def build_index(data):
 <div class="chapter-grid">{links}</div>
 </div>
 <div class="footer-count">{BOOK} · 集思阁 · 共 {total} 节</div>
-<div class="src-note">正文据通行电子本整理，个别明显讹字已校改</div>
+<div class="src-note">正文据通行电子本整理，个别明显讹字已校改 · <a href="guizishouzengguofan.txt" download>下载 TXT</a></div>
 </div>
 <button class="top-btn" id="topBtn" onclick="window.scrollTo({{top:0,behavior:'smooth'}})" title="返回顶部">↑</button>
 <script src="../gushi/gushi.js"></script>
