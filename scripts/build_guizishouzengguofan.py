@@ -43,7 +43,11 @@ EXTRA_CSS = """
         .chapter-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
         .chapter-item { padding: 11px 13px; }
         .chapter-item .ch-sub { display: block; font-size: 11px; opacity: .68; margin-top: 3px; }
-        .src-note { text-align: center; padding: 4px 0 16px; font-size: 12px; color: #94a3b8; }
+        .src-note { text-align: center; padding: 4px 0 16px; font-size: 12px; color: #64748b; }
+        @media (prefers-color-scheme: dark) {
+            html:not([data-theme="light"]) .src-note { color: #94a3b8; }
+        }
+        html[data-theme="dark"] .src-note { color: #94a3b8; }
         @media (max-width: 640px) {
             .header-title { font-size: 1.32rem; gap: 8px; }
             .header-title svg { width: 24px; height: 24px; flex: none; }
@@ -118,10 +122,10 @@ def build_index(data):
 <div class="container">
 <div class="header-section">
 <div class="page-header">
-<div class="header-title">
+<h1 class="header-title">
 {HEAD_ICON}
 <span class="ht-text">{BOOK}</span>
-</div>
+</h1>
 <a class="back-link" href="../index.html">← 返回首页</a>
 </div>
 <div class="header-subtitle">范文澜 · 一九四四年作于延安 · 共 {total} 节</div>

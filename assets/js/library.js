@@ -317,7 +317,9 @@ function makeIconTexture(ch, color) {
   const key = ch + '|' + hex;
   const hit = iconTexCache.get(key);
   if (hit) return hit;
-  const s = 256;
+  // 书卷图标显示尺寸约 19px；256×ICON_SS(1.5)=384 的贴图太吃显存。
+  // 160×1.5=240 已有 12 倍超采样，视觉足够，约省 60% 贴图显存。
+  const s = 160;
   const c = document.createElement('canvas'); c.width = c.height = s * ICON_SS;
   const g = c.getContext('2d');
   g.scale(ICON_SS, ICON_SS);

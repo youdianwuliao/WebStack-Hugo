@@ -217,8 +217,15 @@
       .site-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
       .site-card { padding: 14px; }
     }
-    @media (min-width: 769px) and (max-width: 1024px) {
+    @media (min-width: 769px) and (max-width: 1100px) {
+      .site-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (min-width: 1101px) and (max-width: 1399px) {
       .site-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    /* 右侧浮动按钮会压住最后一列；窄桌面给内容区预留 120px */
+    @media (min-width: 769px) and (max-width: 1320px) {
+      main.container { max-width: calc(100vw - 120px); }
     }
 
     /* ===== 性能与美观优化 ===== */
@@ -389,6 +396,8 @@
       .site-card:hover { transform: none; box-shadow: none; }
       .reading-card:hover { transform: none; }
       .share-btn:hover { transform: none; }
+      /* 触屏设备进 3D 会被 library.html 回落，直接隐藏入口，避免白跑一趟 */
+      .action-btn.go-lib, #introTo3d { display: none; }
     }
 
     /* 首屏骨架屏 */
@@ -1521,6 +1530,10 @@
       try { seen = localStorage.getItem(KEY) === '1'; pref = localStorage.getItem(VIEW); } catch (e) {}
       var to3d = document.getElementById('introTo3d');
       var to2d = document.getElementById('introTo2d');
+      if (window.matchMedia && window.matchMedia('(hover: none)').matches) {
+        var skipHint = document.querySelector('.intro-skip');
+        if (skipHint) skipHint.textContent = '稍候自动进入平面导航';
+      }
       if (pref === '3d' && to3d) to3d.classList.add('intro-pref');
       else if (pref === '2d' && to2d) to2d.classList.add('intro-pref');
       // 被动回落 / 明确要平面 / 爬虫：不放开场，保留完整 2D 供索引

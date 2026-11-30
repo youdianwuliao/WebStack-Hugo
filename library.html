@@ -5,8 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
 <title>集思阁 · 天书</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="modulepreload" href="assets/three/three.module.min.js">
-<link rel="preload" href="nav.json" as="fetch" crossorigin="anonymous" fetchpriority="high">
 <style>
   :root { --ink: #e9dcc3; --warm: #ffb86b; }
   * { box-sizing: border-box; }
@@ -265,6 +263,14 @@
         location.replace('index.html?from=' + (touch ? 'mobile' : lowEnd ? 'lowend' : 'nowebgl'));
         return;
       }
+      // 通过设备/WebGL 检测后才预加载 three.js，避免触屏端白下载 670KB 再回落 2D
+      var pre = document.createElement('link');
+      pre.rel = 'modulepreload';
+      pre.href = 'assets/three/three.module.min.js';
+      document.head.appendChild(pre);
+      var preNav = document.createElement('link');
+      preNav.rel = 'preload'; preNav.as = 'fetch'; preNav.href = 'nav.json';
+      document.head.appendChild(preNav);
       // 首页默认会跳到本页，统计必须在最终落地页补注入；sessionStorage 与 2D 幂等去重
       (function () {
         var LA_ID = "3RCu6CKVyr0YMbbv";
@@ -297,7 +303,7 @@
       }
       // /assets/* 是 7 天长缓存且同名覆盖不会让 CDN 失效，主模块必须带版本号做 cache busting
       var s = document.createElement('script');
-      s.type = 'module'; s.src = 'assets/js/library.js?v=121';
+      s.type = 'module'; s.src = 'assets/js/library.js?v=122';
       document.body.appendChild(s);
     })();
   </script>
