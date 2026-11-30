@@ -23,23 +23,23 @@
         @media (prefers-color-scheme: dark) {
             :root {
                 color-scheme: dark;
-                --accent: #7eb3e8;
-                --accent-light: #a8cdf0;
-                --accent-soft: rgba(126, 179, 232, 0.12);
-                --accent-border: rgba(126, 179, 232, 0.3);
-                --bg1: #111827; --bg2: #0f172a; --bg3: #1a2332;
-                --card-bg: rgba(30, 41, 59, 0.92);
-                --card-border: rgba(100, 116, 139, 0.25);
-                --text: #e2e8f0;
-                --text-light: #94a3b8;
-                --body-text: #cbd5e1;
-                --h3-color: #93c5fd;
-                --strong-color: #f1f5f9;
-                --quote-bg: rgba(126, 179, 232, 0.08);
-                --quote-border: #475569;
-                --quote-color: #a0aec0;
-                --hr-color: #334155;
-                --btn-shadow: rgba(126, 179, 232, 0.35);
+                --accent: #6fa8d6;
+                --accent-light: #8fc0e0;
+                --accent-soft: rgba(111, 168, 214, 0.12);
+                --accent-border: rgba(111, 168, 214, 0.3);
+                --bg1: #0b1220; --bg2: #0a101a; --bg3: #111a28;
+                --card-bg: rgba(16, 29, 47, 0.94);
+                --card-border: rgba(34, 54, 77, 0.8);
+                --text: #c7d5e6;
+                --text-light: #8399b3;
+                --body-text: #b8c7d9;
+                --h3-color: #7fb3d6;
+                --strong-color: #e2ecf7;
+                --quote-bg: rgba(111, 168, 214, 0.08);
+                --quote-border: #3b5a78;
+                --quote-color: #a8b8ca;
+                --hr-color: #1e3045;
+                --btn-shadow: rgba(111, 168, 214, 0.35);
             }
         }
         html[data-theme="light"] {
@@ -149,6 +149,10 @@
         }
         .tool-btn:hover { background: var(--accent); color: #fff; }
         .tool-btn.active { background: var(--accent); color: #fff; }
+        @media (prefers-color-scheme: dark) {
+            html:not([data-theme="light"]) .tool-btn.active { background: #1c3a56; color: #c7d5e6; }
+        }
+        html[data-theme="dark"] .tool-btn.active { background: #1c3a56; color: #c7d5e6; }
         .tool-divider { width: 1px; height: 18px; background: var(--hr-color); margin: 0 4px; }
 
         /* ===== 阅读进度条 ===== */
