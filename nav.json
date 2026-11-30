@@ -124,7 +124,7 @@
           "items": [
             {
               "title": "DeepSeek",
-              "icon": "/assets/images/logos/deepseek.png",
+              "icon": "/assets/images/logos/deepseek.png?v=2",
               "url": "https://chat.deepseek.com/",
               "description": "探索未知之境"
             },
@@ -154,7 +154,7 @@
             },
             {
               "title": "豆包",
-              "icon": "/assets/images/logos/doubao.png",
+              "icon": "/assets/images/logos/doubao.png?v=2",
               "url": "https://www.doubao.com/chat/",
               "description": "语音通话"
             },
@@ -166,7 +166,7 @@
             },
             {
               "title": "爱派 AiPy",
-              "icon": "/assets/images/logos/aipyaipy.png",
+              "icon": "/assets/images/logos/aipyaipy.png?v=2",
               "url": "https://www.aipyaipy.com/",
               "description": "超级 AI 牛马"
             },
@@ -190,7 +190,7 @@
             },
             {
               "title": "海豚 AI",
-              "icon": "/assets/images/logos/ttson.png",
+              "icon": "/assets/images/logos/ttson.png?v=2",
               "url": "https://www.ttson.cn/",
               "description": "配音复制"
             },
@@ -290,25 +290,25 @@
             },
             {
               "title": "RAGFlow",
-              "icon": "/assets/images/logos/ragflow.png",
+              "icon": "/assets/images/logos/ragflow.png?v=2",
               "url": "https://ragflow.io/",
               "description": "智能问答"
             },
             {
               "title": "RAG Web UI",
-              "icon": "/assets/images/logos/rag-web-ui.png",
+              "icon": "/assets/images/logos/rag-web-ui.png?v=2",
               "url": "https://github.com/rag-web-ui/rag-web-ui",
               "description": "智能问答系统"
             },
             {
               "title": "AnythingLLM",
-              "icon": "/assets/images/logos/anythingllm.png",
+              "icon": "/assets/images/logos/anythingllm.png?v=2",
               "url": "https://anythingllm.com/",
               "description": "AI in one desktop application"
             },
             {
               "title": "Dify",
-              "icon": "/assets/images/logos/dify.png",
+              "icon": "/assets/images/logos/dify.png?v=2",
               "url": "https://dify.ai/",
               "description": "AI 应用创新引擎"
             },
@@ -350,7 +350,7 @@
             },
             {
               "title": "WeKnora",
-              "icon": "/assets/images/logos/weknora.png",
+              "icon": "/assets/images/logos/weknora.png?v=2",
               "url": "https://weknora.weixin.qq.com/",
               "description": "腾讯开源的企业级知识管理框架，RAG 问答 / Agent 推理 / 自动 Wiki"
             }
@@ -373,7 +373,7 @@
             },
             {
               "title": "Ollama",
-              "icon": "/assets/images/logos/ollama.png",
+              "icon": "/assets/images/logos/ollama.png?v=2",
               "url": "https://ollama.com/",
               "description": "运行大模型"
             },
@@ -529,13 +529,13 @@
         },
         {
           "title": "Yantr",
-          "icon": "/assets/images/logos/yantr.png",
+          "icon": "/assets/images/logos/yantr.png?v=2",
           "url": "https://yantr.org/",
           "description": "家庭实验室应用商店，可在您自己的硬件上部署100多个自托管应用——Ollama、Nextcloud、Jellyfin 等——只需一条 Docker Compose 命令。无需更换操作系统，无厂商锁定"
         },
         {
           "title": "AtomGit",
-          "icon": "/assets/images/logos/gitcode.png",
+          "icon": "/assets/images/logos/gitcode.png?v=2",
           "url": "https://gitcode.com/",
           "description": "华为代码托管"
         },
@@ -583,7 +583,7 @@
         },
         {
           "title": "GraalVM",
-          "icon": "/assets/images/logos/graalvm.png",
+          "icon": "/assets/images/logos/graalvm.png?v=2",
           "url": "https://www.graalvm.org/",
           "description": "免费 JDK"
         },
@@ -613,7 +613,7 @@
         },
         {
           "title": "如梦技术",
-          "icon": "/assets/images/logos/dreamlu.png",
+          "icon": "/assets/images/logos/dreamlu.png?v=2",
           "url": "https://www.dreamlu.net/",
           "description": "Java 开源基础设施套件，mica 系列微服务与 AI 组件"
         }
@@ -665,7 +665,7 @@
             },
             {
               "title": "Zeabur",
-              "icon": "/assets/images/logos/zeabur.png",
+              "icon": "/assets/images/logos/zeabur.png?v=2",
               "url": "https://zeabur.com/zh-CN",
               "description": "免费 Docker 空间"
             },
@@ -689,7 +689,7 @@
             },
             {
               "title": "DigitalPlat Domains",
-              "icon": "/assets/images/logos/digitalplat.png",
+              "icon": "/assets/images/logos/digitalplat.png?v=2",
               "url": "https://domain.digitalplat.org/",
               "description": "免费注册公共域名，支持自备 DNS 与托管商"
             },
@@ -757,25 +757,25 @@
         },
         {
           "title": "n8n",
-          "icon": "/assets/images/logos/n8n.png",
+          "icon": "/assets/images/logos/n8n.png?v=2",
           "url": "https://n8n.io/",
           "description": "工作流程自动化工具"
         },
         {
           "title": "青龙面板",
-          "icon": "/assets/images/logos/qinglong.png",
+          "icon": "/assets/images/logos/qinglong.png?v=2",
           "url": "https://qinglong.online/",
           "description": "定时任务管理平台"
         },
         {
           "title": "Server酱",
-          "icon": "/assets/images/logos/ftqq.png",
+          "icon": "/assets/images/logos/ftqq.png?v=2",
           "url": "https://sct.ftqq.com/",
           "description": "极简推送 API"
         },
         {
           "title": "Genymotion",
-          "icon": "/assets/images/logos/genymotion.png",
+          "icon": "/assets/images/logos/genymotion.png?v=2",
           "url": "https://www.genymotion.com/",
           "description": "安卓模拟器"
         },
@@ -805,19 +805,19 @@
         },
         {
           "title": "Microsoft Clarity",
-          "icon": "/assets/images/logos/clarity.png",
+          "icon": "/assets/images/logos/clarity.png?v=2",
           "url": "https://clarity.microsoft.com/",
           "description": "微软免费的埋点工具"
         },
         {
           "title": "Arthas",
-          "icon": "/assets/images/logos/arthas.png",
+          "icon": "/assets/images/logos/arthas.png?v=2",
           "url": "https://arthas.aliyun.com/",
           "description": "Java 应用诊断利器"
         },
         {
           "title": "Tailscale",
-          "icon": "/assets/images/logos/tailscale.png",
+          "icon": "/assets/images/logos/tailscale.png?v=2",
           "url": "https://tailscale.com/",
           "description": "VNN 基于 WireGuard"
         },
@@ -841,25 +841,25 @@
         },
         {
           "title": "Sealos",
-          "icon": "/assets/images/logos/sealos.png",
+          "icon": "/assets/images/logos/sealos.png?v=2",
           "url": "https://sealos.io/",
           "description": "Sealos"
         },
         {
           "title": "KubeGems",
-          "icon": "/assets/images/logos/kubegems.png",
+          "icon": "/assets/images/logos/kubegems.png?v=2",
           "url": "https://www.kubegems.io",
           "description": "KubeGems"
         },
         {
           "title": "Rainbond",
-          "icon": "/assets/images/logos/rainbound.png",
+          "icon": "/assets/images/logos/rainbound.png?v=2",
           "url": "https://www.rainbond.com/",
           "description": "rainbond"
         },
         {
           "title": "商家自助保障平台",
-          "icon": "/assets/images/logos/zfb.png",
+          "icon": "/assets/images/logos/zfb.png?v=2",
           "url": "https://opensupport.alipay.com/kaproject/p/workplace",
           "description": "压力测试"
         },
@@ -931,7 +931,7 @@
         },
         {
           "title": "Weakpass",
-          "icon": "/assets/images/logos/weakpass.png",
+          "icon": "/assets/images/logos/weakpass.png?v=2",
           "url": "https://weakpass.com/",
           "description": "弱口令字典的网站"
         },
@@ -961,13 +961,13 @@
         },
         {
           "title": "eCapture",
-          "icon": "/assets/images/logos/ecapture.png",
+          "icon": "/assets/images/logos/ecapture.png?v=2",
           "url": "https://ecapture.cc/",
           "description": "无证书抓包"
         },
         {
           "title": "Apktool",
-          "icon": "/assets/images/logos/apktool.png",
+          "icon": "/assets/images/logos/apktool.png?v=2",
           "url": "https://apktool.org/",
           "description": "反编译 APK"
         },
@@ -1087,7 +1087,7 @@
         },
         {
           "title": "XDOUBAN",
-          "icon": "/assets/images/logos/xdouban.png",
+          "icon": "/assets/images/logos/xdouban.png?v=2",
           "url": "https://xdouban.com/",
           "description": "温暖的音乐下载站"
         },
@@ -1159,7 +1159,7 @@
         },
         {
           "title": "弟弟快看",
-          "icon": "/assets/images/logos/ddkk.png",
+          "icon": "/assets/images/logos/ddkk.png?v=2",
           "url": "https://ddkk.com/",
           "description": "程序员编程资料站"
         },
@@ -1213,7 +1213,7 @@
         },
         {
           "title": "Internet Archive",
-          "icon": "/assets/images/logos/archive.png",
+          "icon": "/assets/images/logos/archive.png?v=2",
           "url": "https://archive.org/",
           "description": "互联网博物馆"
         },
@@ -1225,7 +1225,7 @@
         },
         {
           "title": "音乐解锁",
-          "icon": "/assets/images/logos/yinyuejiesuo.png",
+          "icon": "/assets/images/logos/yinyuejiesuo.png?v=2",
           "url": "https://www.yinyuejiesuo.com/",
           "description": "在线免费转换"
         },
@@ -1291,7 +1291,7 @@
         },
         {
           "title": "线报酷",
-          "icon": "/assets/images/logos/xiaobao.png",
+          "icon": "/assets/images/logos/xiaobao.png?v=2",
           "url": "https://new.xianbao.fun/",
           "description": "线报酷"
         },
@@ -1351,7 +1351,7 @@
         },
         {
           "title": "80joy",
-          "icon": "/assets/images/logos/80joy.png",
+          "icon": "/assets/images/logos/80joy.png?v=2",
           "url": "https://www.80joy.com/",
           "description": "在线玩游戏"
         },
@@ -1393,19 +1393,19 @@
         },
         {
           "title": "LuckyGameTools",
-          "icon": "/assets/images/logos/luckygametools.png",
+          "icon": "/assets/images/logos/luckygametools.png?v=2",
           "url": "https://luckygametools.github.io/README_zh.html",
           "description": "免费万能工具"
         },
         {
           "title": "风灵月影",
-          "icon": "/assets/images/logos/feng.png",
+          "icon": "/assets/images/logos/feng.png?v=2",
           "url": "https://flingtrainer.com/",
           "description": "风灵月影"
         },
         {
           "title": "GOG",
-          "icon": "/assets/images/logos/gog.png",
+          "icon": "/assets/images/logos/gog.png?v=2",
           "url": "https://www.gog.com/",
           "description": "属于你的游戏"
         },
@@ -1423,7 +1423,7 @@
         },
         {
           "title": "GKinto",
-          "icon": "/assets/images/logos/gkinto.png",
+          "icon": "/assets/images/logos/gkinto.png?v=2",
           "url": "https://www.gkinto.com/",
           "description": "游戏大桶"
         },
@@ -1435,7 +1435,7 @@
         },
         {
           "title": "Pegasus",
-          "icon": "/assets/images/logos/pegasus.png",
+          "icon": "/assets/images/logos/pegasus.png?v=2",
           "url": "https://pegasus-frontend.org/",
           "description": "天马模拟器"
         },
@@ -1477,7 +1477,7 @@
         },
         {
           "title": "机地",
-          "icon": "/assets/images/logos/jidiyouxi.png",
+          "icon": "/assets/images/logos/jidiyouxi.png?v=2",
           "url": "https://www.jidiyouxi.com/",
           "description": "玩游戏来机地"
         },
@@ -1501,19 +1501,19 @@
         },
         {
           "title": "5play",
-          "icon": "/assets/images/logos/5play.png",
+          "icon": "/assets/images/logos/5play.png?v=2",
           "url": "https://5play.org/",
           "description": "安卓游戏"
         },
         {
           "title": "MODYOLO",
-          "icon": "/assets/images/logos/modyolo.png",
+          "icon": "/assets/images/logos/modyolo.png?v=2",
           "url": "https://modyolo.com/",
           "description": "游戏盒子"
         },
         {
           "title": "老登资源站",
-          "icon": "/assets/images/logos/ldzyz.png",
+          "icon": "/assets/images/logos/ldzyz.png?v=2",
           "url": "https://www.ldzyz.com/",
           "description": "游戏网站"
         },
@@ -1525,19 +1525,19 @@
         },
         {
           "title": "EmulatorJS",
-          "icon": "/assets/images/logos/emulatorjs.png",
+          "icon": "/assets/images/logos/emulatorjs.png?v=2",
           "url": "https://emulatorjs.org/",
           "description": "在线模拟器平台，支持多种经典游戏机模拟"
         },
         {
           "title": "Anbernic",
-          "icon": "/assets/images/logos/anbernic.png",
+          "icon": "/assets/images/logos/anbernic.png?v=2",
           "url": "https://win.anbernic.com/cn/",
           "description": "开源掌机一哥"
         },
         {
           "title": "Retroid Pocket",
-          "icon": "/assets/images/logos/retroid.png",
+          "icon": "/assets/images/logos/retroid.png?v=2",
           "url": "https://www.retroid.cn/",
           "description": "RP 系列"
         },
@@ -1567,7 +1567,7 @@
         },
         {
           "title": "掌机圈",
-          "icon": "/assets/images/logos/zhangjiquan.png",
+          "icon": "/assets/images/logos/zhangjiquan.png?v=2",
           "url": "https://zhangjiquan.com/",
           "description": "关注游戏掌机"
         },
@@ -1651,7 +1651,7 @@
         },
         {
           "title": "OpenCut",
-          "icon": "/assets/images/logos/opencut.png",
+          "icon": "/assets/images/logos/opencut.png?v=2",
           "url": "https://opencut.app/",
           "description": "浏览器内运行的开源视频编辑器"
         },
@@ -1765,19 +1765,19 @@
         },
         {
           "title": "Z-Library",
-          "icon": "/assets/images/logos/zlib.png",
+          "icon": "/assets/images/logos/zlib.png?v=2",
           "url": "https://zlib.ch",
           "description": "通往知识和文化的门户"
         },
         {
           "title": "阡陌居",
-          "icon": "/assets/images/logos/1000qm.png",
+          "icon": "/assets/images/logos/1000qm.png?v=2",
           "url": "https://www.1000qm.vip/",
           "description": "小说下载"
         },
         {
           "title": "鹿鸣川",
-          "icon": "/assets/images/logos/lunarora.png",
+          "icon": "/assets/images/logos/lunarora.png?v=2",
           "url": "https://lunarora.com/",
           "description": "呦呦鹿鸣处 书卷汇成川"
         },
@@ -1801,7 +1801,7 @@
         },
         {
           "title": "百度网盘",
-          "icon": "/assets/images/logos/baidupan.png",
+          "icon": "/assets/images/logos/baidupan.png?v=2",
           "url": "https://pan.baidu.com/",
           "description": "https://pan.baidu.com/."
         },
@@ -1813,7 +1813,7 @@
         },
         {
           "title": "城通网盘",
-          "icon": "/assets/images/logos/ctfile.png",
+          "icon": "/assets/images/logos/ctfile.png?v=2",
           "url": "https://www.ctfile.com/",
           "description": "公有云 5G 空间"
         },
