@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>集思阁</title>
   <meta name="description" content="集思阁 - 精选 AI 工具、运维监控、开发设计、影音视频、网盘资源等 200+ 优质网站导航，涵盖 ChatGPT、GitHub、哔哩哔哩等实用站点，网址一键直达。">
   <meta name="keywords" content="集思阁,网址导航,网址大全,AI工具,人工智能,ChatGPT,ChatGLM,运维监控,安全工具,开发设计,影音视频,网盘资源,实用网站,好用的网站">
@@ -118,7 +118,7 @@
     .star-dust { position: fixed; border-radius: 50%; pointer-events: none; z-index: 249; }
     .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 1; }
     
-    header { background: linear-gradient(135deg, var(--header-bg1) 0%, var(--header-bg2) 100%); border-bottom: 1px solid var(--header-border); padding: 36px 20px 28px; position: relative; }
+    header { background: linear-gradient(135deg, var(--header-bg1) 0%, var(--header-bg2) 100%); border-bottom: 1px solid var(--header-border); padding: calc(36px + env(safe-area-inset-top, 0px)) 20px 28px; position: relative; }
     header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--primary), var(--accent), var(--primary)); }
     header::after { content: none; }
     html.night-mode header::after, .night-mode header::after { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0.32; background-image: radial-gradient(1.2px 1.2px at 40px 20px, var(--accent-light) 50%, transparent 100%), radial-gradient(1px 1px at 120px 60px, rgba(74,144,217,.6) 50%, transparent 100%), radial-gradient(1.4px 1.4px at 200px 100px, var(--accent-light) 50%, transparent 100%), radial-gradient(1px 1px at 80px 120px, rgba(74,144,217,.5) 50%, transparent 100%), radial-gradient(1.2px 1.2px at 160px 40px, rgba(74,144,217,.7) 50%, transparent 100%), radial-gradient(1px 1px at 240px 140px, var(--accent-light) 50%, transparent 100%), radial-gradient(1.3px 1.3px at 30px 90px, rgba(74,144,217,.5) 50%, transparent 100%), radial-gradient(1px 1px at 300px 30px, rgba(74,144,217,.6) 50%, transparent 100%), radial-gradient(1.2px 1.2px at 350px 120px, var(--accent-light) 50%, transparent 100%), radial-gradient(1px 1px at 190px 160px, rgba(74,144,217,.55) 50%, transparent 100%); background-size: 380px 200px; }
@@ -212,7 +212,7 @@
       header h1 a { margin-right: -0.16em; }
       .brand-seal { top: -6px; right: -12px; width: 24px; height: 24px; }
       .brand-tagline { font-size: 12px; letter-spacing: 0.28em; text-indent: 0.28em; }
-      header { padding: 28px 15px 22px; }
+      header { padding: calc(28px + env(safe-area-inset-top, 0px)) 15px 22px; }
       .header-quote { display: none; }
       .site-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
       .site-card { padding: 14px; }
