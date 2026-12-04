@@ -111,6 +111,12 @@
           "icon": "/assets/images/logos/x.png",
           "url": "https://x.com/",
           "description": "X（原 Twitter）社交平台"
+        },
+        {
+          "title": "车质网",
+          "icon": "/assets/images/logos/12365auto.png",
+          "url": "https://www.12365auto.com/",
+          "description": "汽车投诉受理与品质评价平台"
         }
       ]
     },
