@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#A3271B"/>
+  <rect x="5.5" y="5.5" width="53" height="53" rx="7" fill="none" stroke="#F6EEDD" stroke-width="1.4" opacity=".5"/>
+  <text x="50%" y="55%" font-family="Noto Serif SC, Source Han Serif SC, SimSun, serif" font-size="37" fill="#F8F1E2" text-anchor="middle" dominant-baseline="middle">跳</text>
+  <circle cx="48" cy="47" r="4" fill="#E9C06A"/>
+  <rect x="46.6" y="45.6" width="2.8" height="2.8" fill="#A3271B"/>
+</svg>

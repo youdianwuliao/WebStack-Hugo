@@ -1350,6 +1350,12 @@
       "sidebarIcon": "fas fa-gamepad",
       "items": [
         {
+          "title": "跳跳乐",
+          "icon": "/assets/images/logos/tiaotiaole.svg",
+          "url": "./game.html",
+          "description": "本站自研 · 无尽跑小游戏：跳、滑、四季轮转"
+        },
+        {
           "title": "测试玩",
           "icon": "/assets/images/logos/ceshi.png",
           "url": "https://ngui.justgame.top/",
