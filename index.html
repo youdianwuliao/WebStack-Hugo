@@ -1353,7 +1353,7 @@
       function loadQuotes() {
         if (window.QUOTES && window.QUOTES.length) return Promise.resolve();
         if (quotesPromise) return quotesPromise;
-        quotesPromise = loadScript('assets/js/quotes.js').catch(() => {});
+        quotesPromise = loadScript('assets/js/quotes.js?v=2').catch(() => {});
         return quotesPromise;
       }
       function setup() {
