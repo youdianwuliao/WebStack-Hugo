@@ -622,6 +622,12 @@
           "icon": "/assets/images/logos/dreamlu.png?v=2",
           "url": "https://www.dreamlu.net/",
           "description": "Java 开源基础设施套件，mica 系列微服务与 AI 组件"
+        },
+        {
+          "title": "SQLines",
+          "icon": "/assets/images/logos/sqlines.png",
+          "url": "https://www.sqlines.com/",
+          "description": "数据库迁移与 SQL 转换工具，跨数据库平台转换表结构、存储过程和查询脚本"
         }
       ],
       "subcategories": [
