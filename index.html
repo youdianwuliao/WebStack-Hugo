@@ -49,6 +49,7 @@
   </script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="nav.json" as="fetch" crossorigin="anonymous" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/images/header-ink.webp?v=2" fetchpriority="high">
   <style>
     :root {
       --bg: #f0f2f5;
@@ -124,7 +125,7 @@
     header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; z-index: 3; background: linear-gradient(90deg, var(--primary), var(--accent), var(--primary)); }
     header::after { content: none; }
     .header-bg { position: absolute; inset: 0; z-index: 0; pointer-events: none; background: url('assets/images/header-ink.webp?v=2') center 75% / cover no-repeat; opacity: 0.5; }
-    html.night-mode .header-bg, .night-mode .header-bg { opacity: 0.24; filter: invert(1) hue-rotate(180deg); }
+    html.night-mode .header-bg, .night-mode .header-bg { background-image: url('assets/images/header-ink-night.webp?v=1'); opacity: 0.24; }
     html.night-mode header::after, .night-mode header::after { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0.16; background-image: radial-gradient(1.2px 1.2px at 40px 20px, var(--accent-light) 50%, transparent 100%), radial-gradient(1px 1px at 120px 60px, rgba(74,144,217,.6) 50%, transparent 100%), radial-gradient(1.4px 1.4px at 200px 100px, var(--accent-light) 50%, transparent 100%), radial-gradient(1px 1px at 80px 120px, rgba(74,144,217,.5) 50%, transparent 100%), radial-gradient(1.2px 1.2px at 160px 40px, rgba(74,144,217,.7) 50%, transparent 100%), radial-gradient(1px 1px at 240px 140px, var(--accent-light) 50%, transparent 100%), radial-gradient(1.3px 1.3px at 30px 90px, rgba(74,144,217,.5) 50%, transparent 100%), radial-gradient(1px 1px at 300px 30px, rgba(74,144,217,.6) 50%, transparent 100%), radial-gradient(1.2px 1.2px at 350px 120px, var(--accent-light) 50%, transparent 100%), radial-gradient(1px 1px at 190px 160px, rgba(74,144,217,.55) 50%, transparent 100%); background-size: 380px 200px; }
     .header-content { display: flex; flex-direction: column; align-items: center; max-width: 1200px; margin: 0 auto; gap: 22px; position: relative; z-index: 2; }
     .search-area { flex: 1; display: flex; justify-content: center; width: 100%; }
