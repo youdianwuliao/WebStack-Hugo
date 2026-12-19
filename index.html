@@ -49,7 +49,7 @@
   </script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="nav.json" as="fetch" crossorigin="anonymous" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/images/header-ink.webp?v=2" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/images/header-ink.webp?v=3" fetchpriority="high">
   <style>
     :root {
       --bg: #f0f2f5;
@@ -121,11 +121,11 @@
     .star-dust { position: fixed; border-radius: 50%; pointer-events: none; z-index: 249; }
     .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 1; }
     
-    header { background: linear-gradient(135deg, var(--header-bg1) 0%, var(--header-bg2) 100%); border-bottom: 1px solid var(--header-border); padding: calc(36px + env(safe-area-inset-top, 0px)) 20px 28px; position: relative; }
+    header { background: linear-gradient(135deg, var(--header-bg1) 0%, var(--header-bg2) 100%); border-bottom: 1px solid var(--header-border); padding: calc(110px + env(safe-area-inset-top, 0px)) 20px 90px; position: relative; }
     header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; z-index: 3; background: linear-gradient(90deg, var(--primary), var(--accent), var(--primary)); }
     header::after { content: none; }
-    .header-bg { position: absolute; inset: 0; z-index: 0; pointer-events: none; background: url('assets/images/header-ink.webp?v=2') center 75% / cover no-repeat; opacity: 0.5; }
-    html.night-mode .header-bg, .night-mode .header-bg { background-image: url('assets/images/header-ink-night.webp?v=1'); opacity: 0.24; }
+    .header-bg { position: absolute; inset: 0; z-index: 0; pointer-events: none; background: url('assets/images/header-ink.webp?v=3') center 75% / cover no-repeat; opacity: 0.5; }
+    html.night-mode .header-bg, .night-mode .header-bg { background-image: url('assets/images/header-ink-night.webp?v=2'); opacity: 0.24; }
     html.night-mode header::after, .night-mode header::after { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0.16; background-image: radial-gradient(1.2px 1.2px at 40px 20px, var(--accent-light) 50%, transparent 100%), radial-gradient(1px 1px at 120px 60px, rgba(74,144,217,.6) 50%, transparent 100%), radial-gradient(1.4px 1.4px at 200px 100px, var(--accent-light) 50%, transparent 100%), radial-gradient(1px 1px at 80px 120px, rgba(74,144,217,.5) 50%, transparent 100%), radial-gradient(1.2px 1.2px at 160px 40px, rgba(74,144,217,.7) 50%, transparent 100%), radial-gradient(1px 1px at 240px 140px, var(--accent-light) 50%, transparent 100%), radial-gradient(1.3px 1.3px at 30px 90px, rgba(74,144,217,.5) 50%, transparent 100%), radial-gradient(1px 1px at 300px 30px, rgba(74,144,217,.6) 50%, transparent 100%), radial-gradient(1.2px 1.2px at 350px 120px, var(--accent-light) 50%, transparent 100%), radial-gradient(1px 1px at 190px 160px, rgba(74,144,217,.55) 50%, transparent 100%); background-size: 380px 200px; }
     .header-content { display: flex; flex-direction: column; align-items: center; max-width: 1200px; margin: 0 auto; gap: 22px; position: relative; z-index: 2; }
     .search-area { flex: 1; display: flex; justify-content: center; width: 100%; }
@@ -207,7 +207,7 @@
       .search-area { justify-content: center; }
       .search-wrapper { max-width: 100%; width: 100%; height: 48px; }
       .search-wrapper button { height: 36px; padding: 0 18px; font-size: 12px; }
-      header { padding: calc(28px + env(safe-area-inset-top, 0px)) 15px 22px; }
+      header { padding: calc(56px + env(safe-area-inset-top, 0px)) 15px 40px; }
       .header-quote { display: none; }
       .site-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
       .site-card { padding: 14px; }
@@ -232,7 +232,10 @@
     @media (min-width: 769px) and (max-width: 1100px) {
       .site-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
-    @media (min-width: 1101px) and (max-width: 1399px) {
+    @media (min-width: 769px) and (max-width: 1024px) {
+      header { padding: calc(60px + env(safe-area-inset-top, 0px)) 20px 44px; }
+    }
+    @media (min-width: 1101px) and (max-width: 1599px) {
       .site-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     }
     /* 右侧浮动按钮会压住最后一列；窄桌面给内容区预留 120px */
@@ -847,7 +850,7 @@
       const iconSrc = escapeHtml(fixIconPath(item.icon));
       const img = eager
         ? `<img src="${iconSrc}" alt="${title}" width="44" height="44" loading="eager" decoding="async" onerror="this.src='${fb}'">`
-        : `<img data-src="${iconSrc}" src="${ICON_PLACEHOLDER}" alt="${title}" width="44" height="44" loading="lazy" decoding="async" onerror="this.src='${fb}'">`;
+        : `<img data-src="${iconSrc}" src="${ICON_PLACEHOLDER}" alt="${title}" width="44" height="44" loading="lazy" fetchpriority="low" decoding="async" onerror="this.src='${fb}'">`;
       const ext = /^(https?:)?\/\//i.test(item.url);
       const target = ext ? ' target="_blank" rel="noopener"' : '';
       return `<div class="site-card-wrap">
