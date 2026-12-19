@@ -158,13 +158,13 @@ def build_index(poems):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>诗经 · 三百零五篇全集在线阅读</title>
 <meta name="description" content="中国最早诗歌总集，收录周初至春秋中叶诗歌 305 篇，分风、雅、颂三部分，含《关雎》《蒹葭》《氓》《采薇》等名篇全文。">
-<meta name="keywords" content="诗经,诗三百,国风,小雅,大雅,周颂,关雎,蒹葭,古诗,先秦文学,集思阁">
+<meta name="keywords" content="诗经,诗三百,国风,小雅,大雅,周颂,关雎,蒹葭,古诗,先秦文学,汉人小栈">
 <meta property="og:title" content="诗经 · 三百零五篇全集">
 <meta property="og:description" content="中国最早诗歌总集，305 篇全文在线阅读，分风、雅、颂三部分。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}/shijing/">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2f6e4f">
 <link rel="canonical" href="{SITE}/shijing/">
@@ -178,7 +178,7 @@ def build_index(poems):
   "url": "{SITE}/shijing/",
   "inLanguage": "zh-CN",
   "author": {{ "@type": "Person", "name": "周代佚名" }},
-  "isPartOf": {{ "@type": "WebSite", "name": "集思阁", "url": "{SITE}/" }},
+  "isPartOf": {{ "@type": "WebSite", "name": "汉人小栈", "url": "{SITE}/" }},
   "numberOfPages": 305
 }}
 </script>
@@ -197,7 +197,7 @@ def build_index(poems):
 <div class="header-subtitle">中国最早的诗歌总集 · 共 {total} 篇 · {sub}</div>
 </div>
 {''.join(blocks)}
-<div class="footer-count">诗经 · 集思阁 · 共 {total} 篇</div>
+<div class="footer-count">诗经 · 汉人小栈 · 共 {total} 篇</div>
 </div>
 <button class="top-btn" id="topBtn" onclick="window.scrollTo({{top:0,behavior:'smooth'}})" title="返回顶部">↑</button>
 <script src="../gushi/gushi.js"></script>
@@ -227,13 +227,13 @@ def build_poem(item, prev_item, next_item):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{escape(item['title'])} - 诗经 · {escape(item['section'])}</title>
 <meta name="description" content="{escape(desc)}">
-<meta name="keywords" content="诗经,{escape(item['section'])},{escape(item['title'])},{escape(item['chapter'])},古诗,集思阁">
+<meta name="keywords" content="诗经,{escape(item['section'])},{escape(item['title'])},{escape(item['chapter'])},古诗,汉人小栈">
 <meta property="og:title" content="{escape(item['title'])}">
 <meta property="og:description" content="{escape(desc)}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{SITE}/shijing/{item['slug']}.html">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2f6e4f">
 <link rel="canonical" href="{SITE}/shijing/{item['slug']}.html">
@@ -248,7 +248,7 @@ def build_poem(item, prev_item, next_item):
       <span class="meta">{escape(item['section'])}</span>
     </div>
     <h1>{escape(item['title'])}</h1>
-    <div class="meta">第{item['no']}篇 · {escape(full)} · 集思阁</div>
+    <div class="meta">第{item['no']}篇 · {escape(full)} · 汉人小栈</div>
     <div class="article-body">
 {body}
     </div>

@@ -159,13 +159,13 @@ def build_index(arts):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>心史 · 铁函心史 全文在线阅读（附原书书影）</title>
 <meta name="description" content="《心史》宋郑思肖撰，又称《铁函心史》。收咸淳集、大义集、中兴集、久久书、杂文、大义略叙等，存诗二百五十首、文四十篇，附明崇祯刊本原书书影二百四十七叶。">
-<meta name="keywords" content="心史,铁函心史,所南心史,郑思肖,郑所南,咸淳集,大义集,中兴集,久久书,杂文,大义略叙,宋遗民,集思阁">
+<meta name="keywords" content="心史,铁函心史,所南心史,郑思肖,郑所南,咸淳集,大义集,中兴集,久久书,杂文,大义略叙,宋遗民,汉人小栈">
 <meta property="og:title" content="心史 · 铁函心史">
 <meta property="og:description" content="宋郑思肖撰，明崇祯刊本全文在线阅读，附原书书影。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{PRIMARY}">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/">
@@ -180,7 +180,7 @@ def build_index(arts):
   "inLanguage": "zh-Hans",
   "author": {{ "@type": "Person", "name": "郑思肖" }},
   "contributor": {{ "@type": "Person", "name": "林古度（校订）" }},
-  "isPartOf": {{ "@type": "WebSite", "name": "集思阁", "url": "{SITE}/" }},
+  "isPartOf": {{ "@type": "WebSite", "name": "汉人小栈", "url": "{SITE}/" }},
   "numberOfPages": {total}
 }}
 </script>
@@ -210,7 +210,7 @@ def build_index(arts):
 <a class="book-link" href="shuying.html">原书书影 · 明崇祯刊本 247 叶 →</a>
 </div>
 </div>
-<div class="footer-count">心史 · 集思阁 · 共 {total} 篇</div>
+<div class="footer-count">心史 · 汉人小栈 · 共 {total} 篇</div>
 </div>
 <button class="top-btn" id="topBtn" onclick="window.scrollTo({{top:0,behavior:'smooth'}})" title="返回顶部">↑</button>
 <style>
@@ -250,13 +250,13 @@ def build_article(a, prev_a, next_a):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{escape(s(name))} - 心史</title>
 <meta name="description" content="{escape(s(name))}：{escape(s(desc))}">
-<meta name="keywords" content="心史,{escape(s(name))},郑思肖,铁函心史,宋遗民,集思阁">
+<meta name="keywords" content="心史,{escape(s(name))},郑思肖,铁函心史,宋遗民,汉人小栈">
 <meta property="og:title" content="{escape(s(name))} · 心史">
 <meta property="og:description" content="{escape(s(desc))}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/{a['slug']}.html">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{PRIMARY}">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/{a['slug']}.html">
@@ -282,7 +282,7 @@ def build_article(a, prev_a, next_a):
       {TOGGLE_BTN}
     </div>
     <h1{zh_attrs(name)}>{escape(s(name))}</h1>
-    <div class="meta">心史 · 集思阁</div>
+    <div class="meta">心史 · 汉人小栈</div>
     <div class="article-body">
 {body}
     </div>
@@ -426,13 +426,13 @@ def build_shuying(counts):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>心史 书影 · 明崇祯刊本全 247 叶 - 心史</title>
 <meta name="description" content="《心史》明崇祯刊本原书书影，日本内阁文库藏，全二册二百四十七叶，逐叶可放大查看。">
-<meta name="keywords" content="心史书影,铁函心史,明崇祯刊本,内阁文库,郑思肖,古籍书影,集思阁">
+<meta name="keywords" content="心史书影,铁函心史,明崇祯刊本,内阁文库,郑思肖,古籍书影,汉人小栈">
 <meta property="og:title" content="心史 书影 · 明崇祯刊本">
 <meta property="og:description" content="明崇祯刊本原书书影全二百四十七叶，日本内阁文库藏。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/shuying.html">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{PRIMARY}">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/shuying.html">

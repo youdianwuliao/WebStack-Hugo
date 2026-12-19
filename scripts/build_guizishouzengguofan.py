@@ -96,13 +96,13 @@ def build_index(data):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{BOOK} · 范文澜 全文在线阅读</title>
 <meta name="description" content="范文澜 1944 年作于延安的史论，分办团练、与太平军相持、战胜太平军、保守既得成果四节，全文在线阅读。">
-<meta name="keywords" content="汉奸刽子手曾国藩的一生,范文澜,曾国藩,太平天国,湘军,中国近代史,集思阁">
+<meta name="keywords" content="汉奸刽子手曾国藩的一生,范文澜,曾国藩,太平天国,湘军,中国近代史,汉人小栈">
 <meta property="og:title" content="{BOOK} · 范文澜">
 <meta property="og:description" content="范文澜 1944 年作于延安，评述曾国藩镇压太平天国的一生，全文在线阅读。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#33556b">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/">
@@ -116,7 +116,7 @@ def build_index(data):
   "inLanguage": "zh-Hans",
   "author": {{ "@type": "Person", "name": "范文澜" }},
   "datePublished": "1944",
-  "isPartOf": {{ "@type": "WebSite", "name": "集思阁", "url": "{SITE}/" }},
+  "isPartOf": {{ "@type": "WebSite", "name": "汉人小栈", "url": "{SITE}/" }},
   "numberOfPages": {total}
 }}
 </script>
@@ -139,7 +139,7 @@ def build_index(data):
 <div class="vol-desc">范文澜以阶级分析与民族主义立场评述曾国藩的一生：办团练、与太平军相持、攻陷天京，以及战后保守既得成果、处理天津教案。原附于《中国近代史》上册书后。</div>
 <div class="chapter-grid">{links}</div>
 </div>
-<div class="footer-count">{BOOK} · 集思阁 · 共 {total} 节</div>
+<div class="footer-count">{BOOK} · 汉人小栈 · 共 {total} 节</div>
 <div class="src-note">正文据通行电子本整理，个别明显讹字已校改 · <a href="guizishouzengguofan.txt" download>下载 TXT</a></div>
 </div>
 <button class="top-btn" id="topBtn" onclick="window.scrollTo({{top:0,behavior:'smooth'}})" title="返回顶部">↑</button>
@@ -167,13 +167,13 @@ def build_page(s, prev_s, next_s, no):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{escape(s['nav_title'])} - {BOOK}</title>
 <meta name="description" content="{escape(desc)}">
-<meta name="keywords" content="汉奸刽子手曾国藩的一生,范文澜,曾国藩,太平天国,湘军,{escape(s['nav_title'])},集思阁">
+<meta name="keywords" content="汉奸刽子手曾国藩的一生,范文澜,曾国藩,太平天国,湘军,{escape(s['nav_title'])},汉人小栈">
 <meta property="og:title" content="{escape(s['nav_title'])}">
 <meta property="og:description" content="{escape(desc)}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/{s['slug']}.html">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#33556b">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/{s['slug']}.html">
@@ -188,7 +188,7 @@ def build_page(s, prev_s, next_s, no):
       <span class="meta">范文澜</span>
     </div>
     <h1>{escape(s['title'])}</h1>
-    <div class="meta">{escape(s['subtitle'])} · 集思阁</div>
+    <div class="meta">{escape(s['subtitle'])} · 汉人小栈</div>
     <div class="article-body">
 {body}
     </div>

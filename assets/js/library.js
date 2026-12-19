@@ -1,7 +1,7 @@
 import * as THREE from '../three/three.module.min.js';
 
 /* ============================================================
- * 集思阁 · 天书 —— 星图式三维导航
+ * 汉人小栈 · 天书 —— 星图式三维导航
  * 数据与 2D 站共用同一份 nav.json（含子分类），并共用 navRecents / navFavs。
  *   · 阻尼相机：所有位移与转向都平滑过渡，不再瞬移
  *   · 分类直达栏 + 当前位置：永远知道自己在哪、随时归位
@@ -296,7 +296,7 @@ function makeTitleTexture(name, w, h, fs) {
 }
 // 中枢地标：贴在屏幕中上方的固定位置。相机怎么环顾/平移/拉远都不飘，
 // 也不会再压到正好落在画面中上方的分类星团。
-const hubTex = makeTitleTexture('集思阁 · 天书', 760, 150, 66);
+const hubTex = makeTitleTexture('汉人小栈 · 天书', 760, 150, 66);
 const hub = new THREE.Sprite(new THREE.SpriteMaterial({ map: hubTex, transparent: true, depthWrite: false, fog: false }));
 hub.scale.set(42, 42 / hubTex.aspect, 1);
 scene.add(hub);
@@ -2085,7 +2085,7 @@ async function boot() {
     buildCatRail();
     applyHash();               // 支持 #cat-N / #site-<URL> 直达（兼容旧 #book-N）
     const totalText = (clusterInfo.length - urlClusters.length) + ' 类 · ' + bookByUrl.size + ' 站点';
-    if (introTotal) introTotal.textContent = '集思阁 · ' + totalText;
+    if (introTotal) introTotal.textContent = '汉人小栈 · ' + totalText;
     overviewEl.textContent = totalText;
     loadingEl.textContent = '星海已列';
     enterBtn.disabled = false;

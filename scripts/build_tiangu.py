@@ -99,13 +99,13 @@ def build_index(data):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>天工开物 · 明宋应星 上中下三卷十八篇 全文在线阅读</title>
 <meta name="description" content="《天工开物》明宋应星撰，世界上第一部关于农业和手工业生产技术的综合性百科全书，上中下三卷十八篇全文在线阅读，含乃粒、乃服、彰施、冶铸、舟车、佳兵、珠玉等。">
-<meta name="keywords" content="天工开物,宋应星,乃粒,乃服,冶铸,舟车,佳兵,珠玉,古代科技,集思阁">
+<meta name="keywords" content="天工开物,宋应星,乃粒,乃服,冶铸,舟车,佳兵,珠玉,古代科技,汉人小栈">
 <meta property="og:title" content="天工开物 · 上中下三卷">
 <meta property="og:description" content="明宋应星撰，上中下三卷十八篇全文在线阅读。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#3a5a40">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/">
@@ -118,7 +118,7 @@ def build_index(data):
   "url": "{SITE}{DOMAIN_PATH}/",
   "inLanguage": "zh-Hans",
   "author": {{ "@type": "Person", "name": "宋应星" }},
-  "isPartOf": {{ "@type": "WebSite", "name": "集思阁", "url": "{SITE}/" }},
+  "isPartOf": {{ "@type": "WebSite", "name": "汉人小栈", "url": "{SITE}/" }},
   "numberOfPages": {total}
 }}
 </script>
@@ -139,7 +139,7 @@ def build_index(data):
 </div>
 <div class="vol-block"><div class="vol-desc"{zh_attrs(DESC)}>{escape(s(DESC))}</div></div>
 {''.join(blocks)}
-<div class="footer-count">天工开物 · 集思阁 · 共 {total} 篇</div>
+<div class="footer-count">天工开物 · 汉人小栈 · 共 {total} 篇</div>
 </div>
 <button class="top-btn" id="topBtn" onclick="window.scrollTo({{top:0,behavior:'smooth'}})" title="返回顶部">↑</button>
 <script src="../gushi/gushi.js"></script>
@@ -168,13 +168,13 @@ def build_article(a, prev_a, next_a, meta):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{escape(s(a['title']))} - 天工开物</title>
 <meta name="description" content="{escape(s(a['title']))}：{escape(s(''.join(a['paras'])[:76]))}">
-<meta name="keywords" content="天工开物,{escape(s(meta))},{escape(s(a['title']))},宋应星,古代科技,集思阁">
+<meta name="keywords" content="天工开物,{escape(s(meta))},{escape(s(a['title']))},宋应星,古代科技,汉人小栈">
 <meta property="og:title" content="{escape(s(a['title']))}">
 <meta property="og:description" content="{escape(s(''.join(a['paras'])[:76]))}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/{a['slug']}.html">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#3a5a40">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/{a['slug']}.html">
@@ -191,7 +191,7 @@ def build_article(a, prev_a, next_a, meta):
       {TOGGLE_BTN}
     </div>
     <h1{zh_attrs(a['title'])}>{escape(s(a['title']))}</h1>
-    <div class="meta">天工开物 · 集思阁</div>
+    <div class="meta">天工开物 · 汉人小栈</div>
     <div class="article-body">
 {body}
     </div>

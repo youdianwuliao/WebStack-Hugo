@@ -116,13 +116,13 @@ def build_index(data):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{escape(s('檄文 · 歷代討胡檄文 全文在線閱讀'))}</title>
 <meta name="description" content="{escape(s('《檄文》集歷代討胡三檄：朱元璋《諭中原檄》、楊秀清與蕭朝貴《奉天討胡檄布四方諭》、孫中山《奉天討滿檄文》，全文在線閱讀。'))}">
-<meta name="keywords" content="{escape(s('檄文,諭中原檄,奉天討胡檄,奉天討胡檄布四方諭,奉天討滿檄文,朱元璋,洪秀全,楊秀清,蕭朝貴,孫中山,集思阁'))}">
+<meta name="keywords" content="{escape(s('檄文,諭中原檄,奉天討胡檄,奉天討胡檄布四方諭,奉天討滿檄文,朱元璋,洪秀全,楊秀清,蕭朝貴,孫中山,汉人小栈'))}">
 <meta property="og:title" content="{escape(s('檄文 · 歷代討胡檄文'))}">
 <meta property="og:description" content="{escape(s('集歷代討胡三檄，全文在線閱讀。'))}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#9b2226">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/">
@@ -135,7 +135,7 @@ def build_index(data):
   "url": "{SITE}{DOMAIN_PATH}/",
   "inLanguage": "zh-Hans",
   "author": {{ "@type": "Person", "name": "朱元璋 等" }},
-  "isPartOf": {{ "@type": "WebSite", "name": "集思阁", "url": "{SITE}/" }},
+  "isPartOf": {{ "@type": "WebSite", "name": "汉人小栈", "url": "{SITE}/" }},
   "numberOfPages": {total}
 }}
 </script>
@@ -162,7 +162,7 @@ def build_index(data):
 <div class="chapter-grid">{links}</div>
 </div>
 </div>
-<div class="footer-count">檄文 · 集思阁 · 共 {total} 篇</div>
+<div class="footer-count">檄文 · 汉人小栈 · 共 {total} 篇</div>
 </div>
 <button class="top-btn" id="topBtn" onclick="window.scrollTo({{top:0,behavior:'smooth'}})" title="返回顶部">↑</button>
 <script src="../gushi/gushi.js"></script>
@@ -194,13 +194,13 @@ def build_article(a, prev_a, next_a, meta):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{escape(s(a['title']))} - 檄文</title>
 <meta name="description" content="{escape(s(a['title']))}：{escape(s(''.join(paras)[:76]))}">
-<meta name="keywords" content="{escape(s('檄文,' + a['title'] + ',' + a['author'] + ',集思阁'))}">
+<meta name="keywords" content="{escape(s('檄文,' + a['title'] + ',' + a['author'] + ',汉人小栈'))}">
 <meta property="og:title" content="{escape(s(a['title']))}">
 <meta property="og:description" content="{escape(s(''.join(paras)[:76]))}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/{a['slug']}.html">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#9b2226">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/{a['slug']}.html">
@@ -217,7 +217,7 @@ def build_article(a, prev_a, next_a, meta):
       {TOGGLE_BTN}
     </div>
     <h1{zh_attrs(a['title'])}>{escape(s(a['title']))}</h1>
-    <div class="meta"{zh_attrs(meta_trad + ' · 集思阁')}>{meta_line} · 集思阁</div>
+    <div class="meta"{zh_attrs(meta_trad + ' · 汉人小栈')}>{meta_line} · 汉人小栈</div>
     <div class="article-body">
 {body}
     </div>

@@ -88,13 +88,13 @@ def build_index(data):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>楚辞 · 战国楚地诗歌总集 全文在线阅读</title>
 <meta name="description" content="《楚辞》西汉刘向辑，以屈原《离骚》为代表的楚地诗歌总集，十七篇全文在线阅读，含离骚、九歌、天问、九章、招魂等。">
-<meta name="keywords" content="楚辞,离骚,九歌,天问,九章,屈原,楚辞体,诗经,集思阁">
+<meta name="keywords" content="楚辞,离骚,九歌,天问,九章,屈原,楚辞体,诗经,汉人小栈">
 <meta property="og:title" content="楚辞 · 十七篇">
 <meta property="og:description" content="战国楚地诗歌总集，西汉刘向辑，十七篇全文在线阅读。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#6d2840">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/">
@@ -107,7 +107,7 @@ def build_index(data):
   "url": "{SITE}{DOMAIN_PATH}/",
   "inLanguage": "zh-Hans",
   "author": {{ "@type": "Person", "name": "屈原 等（西汉刘向辑）" }},
-  "isPartOf": {{ "@type": "WebSite", "name": "集思阁", "url": "{SITE}/" }},
+  "isPartOf": {{ "@type": "WebSite", "name": "汉人小栈", "url": "{SITE}/" }},
   "numberOfPages": {total}
 }}
 </script>
@@ -134,7 +134,7 @@ def build_index(data):
 <div class="chapter-grid">{links}</div>
 </div>
 </div>
-<div class="footer-count">楚辞 · 集思阁 · 共 {total} 篇</div>
+<div class="footer-count">楚辞 · 汉人小栈 · 共 {total} 篇</div>
 </div>
 <button class="top-btn" id="topBtn" onclick="window.scrollTo({{top:0,behavior:'smooth'}})" title="返回顶部">↑</button>
 <script src="../gushi/gushi.js"></script>
@@ -163,13 +163,13 @@ def build_article(a, prev_a, next_a, meta):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{escape(s(a['title']))} - 楚辞</title>
 <meta name="description" content="{escape(s(a['title']))}：{escape(s(''.join(a['paras'])[:76]))}">
-<meta name="keywords" content="楚辞,{escape(s(a['title']))},屈原,楚辞体,集思阁">
+<meta name="keywords" content="楚辞,{escape(s(a['title']))},屈原,楚辞体,汉人小栈">
 <meta property="og:title" content="{escape(s(a['title']))}">
 <meta property="og:description" content="{escape(s(''.join(a['paras'])[:76]))}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/{a['slug']}.html">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#6d2840">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/{a['slug']}.html">
@@ -186,7 +186,7 @@ def build_article(a, prev_a, next_a, meta):
       {TOGGLE_BTN}
     </div>
     <h1{zh_attrs(a['title'])}>{escape(s(a['title']))}</h1>
-    <div class="meta">楚辞 · 集思阁</div>
+    <div class="meta">楚辞 · 汉人小栈</div>
     <div class="article-body">
 {body}
     </div>

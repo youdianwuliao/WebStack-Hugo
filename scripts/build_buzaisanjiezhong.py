@@ -235,13 +235,13 @@ def chapter_page(ch, idx, total, chapters):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{esc(ch['title'])} - {BOOK}</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="keywords" content="{BOOK},{AUTHOR},{esc(ch['title'])},知乎,修行,集思阁">
+<meta name="keywords" content="{BOOK},{AUTHOR},{esc(ch['title'])},知乎,修行,汉人小栈">
 <meta property="og:title" content="{esc(ch['title'])} · {BOOK}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{HOST}{ch['file']}">
 <meta property="og:image" content="https://www.justgame.top/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{ACCENT}">
 <link rel="canonical" href="{HOST}{ch['file']}">
@@ -301,13 +301,13 @@ def index_page(chapters):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{BOOK} · 者也知乎文字全集在线阅读</title>
 <meta name="description" content="《{BOOK}》收录知乎答主「{AUTHOR}」的文字，谈意识、修行、体证与因果，共 {len(chapters)} 篇，简体全文在线阅读。">
-<meta name="keywords" content="{BOOK},{AUTHOR},知乎,修行,体证,意识,因果,玄学,集思阁">
+<meta name="keywords" content="{BOOK},{AUTHOR},知乎,修行,体证,意识,因果,玄学,汉人小栈">
 <meta property="og:title" content="{BOOK} · {AUTHOR}">
 <meta property="og:description" content="收录知乎答主「{AUTHOR}」的文字，共 {len(chapters)} 篇。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{HOST}">
 <meta property="og:image" content="https://www.justgame.top/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{ACCENT}">
 <link rel="canonical" href="{HOST}">
@@ -320,7 +320,7 @@ def index_page(chapters):
   "url": "{HOST}",
   "inLanguage": "zh-Hans",
   "author": {{ "@type": "Person", "name": "{AUTHOR}" }},
-  "isPartOf": {{ "@type": "WebSite", "name": "集思阁", "url": "https://www.justgame.top/" }},
+  "isPartOf": {{ "@type": "WebSite", "name": "汉人小栈", "url": "https://www.justgame.top/" }},
   "numberOfPages": {len(chapters)}
 }}
 </script>
@@ -436,7 +436,7 @@ def index_page(chapters):
 <div class="chapter-grid">{grid}</div>
 </div>
 <div class="disclaimer">说明：本书文字来自公众号中转载的知乎截图，经 OCR 识读后整理，个别字词可能仍有识读误差，每篇正文末尾可查看该篇原始截图自行核对；仅供个人研读使用，版权归原作者「{AUTHOR}」所有。</div>
-<div class="footer-count">{BOOK} · {AUTHOR} · 集思阁 · 共 {len(chapters)} 篇</div>
+<div class="footer-count">{BOOK} · {AUTHOR} · 汉人小栈 · 共 {len(chapters)} 篇</div>
 </div>
 <button class="top-btn" id="topBtn" onclick="window.scrollTo({{top:0,behavior:'smooth'}})" title="返回顶部">↑</button>
 <script src="../gushi/gushi.js"></script>

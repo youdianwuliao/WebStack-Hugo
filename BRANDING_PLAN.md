@@ -2,7 +2,19 @@
 
 > 本站当前启用方案与备选方案，改站名时按此文档执行。
 
-## 当前方案（启用中）：集思阁
+## 当前方案（启用中）：汉人小栈
+
+**汉人小栈 —— 汉家巧器，小栈一席**
+
+| 项 | 内容 |
+| --- | --- |
+| 站名 | 汉人小栈 |
+| 副标/Slogan | 汉家巧器，小栈一席 |
+| 首页印章字 | 无（2026-12-19 用户决定去掉印章，首页与 3D 天书进入遮罩均不再显示） |
+
+## 备选方案
+
+### 集思阁
 
 **集思阁 —— 搜罗天下巧器，汇于一阁**
 
@@ -12,7 +24,7 @@
 | 副标/Slogan | 搜罗天下巧器，汇于一阁 |
 | 首页印章字 | 思 |
 
-## 备选方案
+> 集思阁为 2026-12-19 更换为汉人小栈前的上一版启用方案；如需回退，按下方要点反向替换即可。
 
 ### 万卷楼
 
@@ -40,8 +52,9 @@
 
 ## 改名操作要点
 
-- 印章为单字章，字取站名**中间字**：天工阁→工，神机阁→机，万卷楼→卷
-- 全局替换站名：约 453 个 `*.html` + `manifest.webmanifest` + `package.json`
-- `index.html` 需单独改三处：h1 站名（约 390 行）、`.brand-tagline` 副标（约 397 行）、品牌印章 SVG `<text>` 内文字（约 394 行）
+- 全局替换站名：当前约 1278 个文件（含各古文子站 `*.html`、`manifest.webmanifest`、`package.json`、`assets/js/library.js`、`scripts/*.py` 等）；部分子站 HTML 含非 UTF-8 字节会被 grep 误判为二进制，需用字节级替换（Python `bytes.replace`）而非 `sed`
+- `index.html` 需单独改：`.intro-inner h2` 站名（带空格，如「汉 人 小 栈」）、`.intro-tag` 副标、`.footer-about` 文案；若启用印章则还需 `.intro-seal` 与 `@keyframes introSeal`
+- `library.html` 若启用印章需改进入遮罩内 `<text>` 字（font-size 47）与 `.intro-seal3d` CSS；当前方案已移除
+- 改完必须递增 `sw.js` 的 `navsite-vNN`，否则旧缓存不会更新
 - 分支 `staticV4`；推送需同时推两个远端：`origin`(GitHub) 与 `gitee`
 - 快速启用「万卷楼」方案：`git revert d22398b`（即恢复 `281853e` 的改动），或直接切到 commit `281853e`，再推送双远端

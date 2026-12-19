@@ -3,7 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>集思阁 · 天书</title>
+<title>汉人小栈 · 天书</title>
+<meta name="description" content="汉人小栈 · 天书 —— 汉家巧器，小栈一席。星图式三维导航，分类星团悬浮于虚空，与平面导航同源，寻你要的那一页。">
+<meta property="og:title" content="汉人小栈 · 天书">
+<meta property="og:description" content="汉家巧器，小栈一席。星图式三维导航，分类星团悬浮于虚空，与平面导航同源。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.justgame.top/library.html">
+<meta property="og:site_name" content="汉人小栈">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <style>
   :root { --ink: #e9dcc3; --warm: #ffb86b; }
@@ -62,13 +68,6 @@
   .anchor b { color: rgba(255,214,140,.62); font-weight: 400; margin-left: 5px; font-size: 10px; }
   .anchor { animation: anchorIn .55s cubic-bezier(.22,.7,.3,1) backwards; }
   @keyframes anchorIn { from { opacity: 0; transform: translate(-50%, -50%) translateY(12px); } }
-
-  /* 进入遮罩的「思」字印章 */
-  .intro-seal3d { width: 64px; height: 64px; margin: 0 auto 4px; color: rgba(255,214,140,.85);
-    filter: drop-shadow(0 0 18px rgba(255,184,107,.45));
-    animation: introSeal3d .9s .2s cubic-bezier(.2,.8,.3,1) backwards; }
-  .intro-seal3d svg { width: 100%; height: 100%; }
-  @keyframes introSeal3d { from { opacity: 0; transform: scale(.6) rotate(-12deg); } }
 
   /* 当前位置 */
   #where { position: fixed; top: 50px; left: 50%; transform: translateX(-50%); z-index: 6;
@@ -202,14 +201,7 @@
 
   <!-- 进入遮罩 -->
   <div id="overlay-intro" class="overlay">
-    <div class="intro-seal3d" aria-hidden="true">
-      <svg viewBox="0 0 100 100">
-        <rect x="5" y="5" width="90" height="90" rx="3" fill="none" stroke="currentColor" stroke-width="7"/>
-        <rect x="15" y="15" width="70" height="70" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/>
-        <text x="50" y="51" text-anchor="middle" dominant-baseline="central" fill="currentColor" font-family="Kaiti SC, STKaiti, KaiTi, serif" font-size="47">思</text>
-      </svg>
-    </div>
-    <h1>集思阁 · 天书</h1>
+    <h1>汉人小栈 · 天书</h1>
     <div class="sub">书卷悬浮于虚空，如星海列宿。数据与平面导航同源，最近访问与收藏两处互通；悬停即显全名，寻你要的那一页。</div>
     <div id="introTotal" class="sub" style="font-size:12px;opacity:.5;letter-spacing:.2em"></div>
     <div class="keys"><b>拖拽空地</b> 环顾 &nbsp;·&nbsp; <b>Shift 拖拽</b> 平移天空 &nbsp;·&nbsp; <b>拖书卷</b> 同类一串跟着走、异类只轻碰 &nbsp;·&nbsp; <b>滚轮</b> 远近 &nbsp;·&nbsp; <b>单击书卷</b> 展卷（远者先拉近） &nbsp;·&nbsp; <b>悬停</b> 显全名 &nbsp;·&nbsp; <b>F</b> 收藏 &nbsp;·&nbsp; <b>Esc</b> 指南 &nbsp;·&nbsp; <b>/</b> 搜索</div>

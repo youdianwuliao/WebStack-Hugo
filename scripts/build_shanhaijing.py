@@ -156,13 +156,13 @@ def build_index(articles):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>山海经 · 十八卷全文在线阅读（附郭璞注）</title>
 <meta name="description" content="《山海经》先秦古籍，山经五篇、海经十三篇全文在线阅读，含南山经、西山经、北山经、东山经、中山经及海外、海内、大荒诸经，晋郭璞注。">
-<meta name="keywords" content="山海经,南山经,西山经,北山经,东山经,中山经,海外经,海内经,大荒经,郭璞注,九尾狐,精卫,夸父,集思阁">
+<meta name="keywords" content="山海经,南山经,西山经,北山经,东山经,中山经,海外经,海内经,大荒经,郭璞注,九尾狐,精卫,夸父,汉人小栈">
 <meta property="og:title" content="山海经 · 十八卷">
 <meta property="og:description" content="先秦地理博物志怪之书，山经五篇、海经十三篇全文在线阅读，附晋郭璞注。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{PRIMARY}">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/">
@@ -177,7 +177,7 @@ def build_index(articles):
   "inLanguage": "zh-Hans",
   "author": {{ "@type": "Person", "name": "佚名" }},
   "contributor": {{ "@type": "Person", "name": "郭璞（注）" }},
-  "isPartOf": {{ "@type": "WebSite", "name": "集思阁", "url": "{SITE}/" }},
+  "isPartOf": {{ "@type": "WebSite", "name": "汉人小栈", "url": "{SITE}/" }},
   "numberOfPages": {total}
 }}
 </script>
@@ -197,7 +197,7 @@ def build_index(articles):
 <div class="header-subtitle">先秦古籍 · 晋郭璞注 · 山经五篇 海经十三篇 · 共 {total} 篇</div>
 </div>
 {''.join(blocks)}
-<div class="footer-count">山海经 · 集思阁 · 共 {total} 篇</div>
+<div class="footer-count">山海经 · 汉人小栈 · 共 {total} 篇</div>
 </div>
 <button class="top-btn" id="topBtn" onclick="window.scrollTo({{top:0,behavior:'smooth'}})" title="返回顶部">↑</button>
 <script src="../gushi/gushi.js"></script>
@@ -247,13 +247,13 @@ def build_article(a, prev_a, next_a):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{escape(s(a['title']))} - 山海经</title>
 <meta name="description" content="{escape(s(a['title']))}：{escape(s(desc))}">
-<meta name="keywords" content="山海经,{escape(s(meta))},{escape(s(a['title']))},郭璞注,上古神话,集思阁">
+<meta name="keywords" content="山海经,{escape(s(meta))},{escape(s(a['title']))},郭璞注,上古神话,汉人小栈">
 <meta property="og:title" content="{escape(s(a['title']))} · 山海经">
 <meta property="og:description" content="{escape(s(desc))}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/{a['slug']}.html">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{PRIMARY}">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/{a['slug']}.html">
@@ -270,7 +270,7 @@ def build_article(a, prev_a, next_a):
       {TOGGLE_BTN}
     </div>
     <h1{zh_attrs(a['title'])}>{escape(s(a['title']))}</h1>
-    <div class="meta">山海经 · 集思阁</div>
+    <div class="meta">山海经 · 汉人小栈</div>
     <div class="article-body">
 {body}
     </div>

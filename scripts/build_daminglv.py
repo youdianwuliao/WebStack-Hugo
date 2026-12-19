@@ -134,13 +134,13 @@ def build_index(data):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>大明律 · 洪武三十年颁行 七律三十卷全文在线阅读</title>
 <meta name="description" content="《大明律》明太祖洪武三十年颁行，七律三十卷四百六十条全文在线阅读，含名例、吏、户、礼、兵、刑、工七律及《御制大明律序》。">
-<meta name="keywords" content="大明律,明律,洪武律,名例律,刑律,法典,明代法律,集思阁">
+<meta name="keywords" content="大明律,明律,洪武律,名例律,刑律,法典,明代法律,汉人小栈">
 <meta property="og:title" content="大明律 · 七律三十卷">
 <meta property="og:description" content="明太祖洪武三十年颁行，七律三十卷全文在线阅读。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1f456e">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/">
@@ -153,7 +153,7 @@ def build_index(data):
   "url": "{SITE}{DOMAIN_PATH}/",
   "inLanguage": "zh-Hant",
   "author": {{ "@type": "Person", "name": "明太祖 敕修" }},
-  "isPartOf": {{ "@type": "WebSite", "name": "集思阁", "url": "{SITE}/" }},
+  "isPartOf": {{ "@type": "WebSite", "name": "汉人小栈", "url": "{SITE}/" }},
   "numberOfPages": {total_arts}
 }}
 </script>
@@ -172,7 +172,7 @@ def build_index(data):
 <div class="header-subtitle">明太祖洪武三十年颁行 · 七律三十卷 · 共 {total_arts} 条 · {sub}</div>
 </div>
 {''.join(blocks)}
-<div class="footer-count">大明律 · 集思阁 · 共 {total_arts} 条</div>
+<div class="footer-count">大明律 · 汉人小栈 · 共 {total_arts} 条</div>
 </div>
 <button class="top-btn" id="topBtn" onclick="window.scrollTo({{top:0,behavior:'smooth'}})" title="返回顶部">↑</button>
 <script src="../gushi/gushi.js"></script>
@@ -198,13 +198,13 @@ def build_article(a, prev_a, next_a, meta):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{escape(a['title'])} - 大明律 · {escape(meta)}</title>
 <meta name="description" content="{escape(a['title'])}：{escape(''.join(a['paras'])[:76])}">
-<meta name="keywords" content="大明律,{escape(meta)},{escape(a['title'])},明代法律,集思阁">
+<meta name="keywords" content="大明律,{escape(meta)},{escape(a['title'])},明代法律,汉人小栈">
 <meta property="og:title" content="{escape(a['title'])}">
 <meta property="og:description" content="{escape(''.join(a['paras'])[:76])}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/{a['slug']}.html">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1f456e">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/{a['slug']}.html">
@@ -219,7 +219,7 @@ def build_article(a, prev_a, next_a, meta):
       <span class="meta">{escape(meta)}</span>
     </div>
     <h1>{escape(a['title'])}</h1>
-    <div class="meta">大明律 · 集思阁</div>
+    <div class="meta">大明律 · 汉人小栈</div>
     <div class="article-body">
 {body}
     </div>
@@ -266,12 +266,12 @@ def main():
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>御制大明律序 - 大明律</title>
 <meta name="description" content="《御制大明律序》及进大明律表，明太祖朱元璋撰。">
-<meta name="keywords" content="大明律,御制大明律序,朱元璋,明代法律,集思阁">
+<meta name="keywords" content="大明律,御制大明律序,朱元璋,明代法律,汉人小栈">
 <meta property="og:title" content="御制大明律序">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{SITE}{DOMAIN_PATH}/{pref_slug}.html">
 <meta property="og:image" content="{SITE}/assets/images/og-cover.png">
-<meta property="og:site_name" content="集思阁">
+<meta property="og:site_name" content="汉人小栈">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1f456e">
 <link rel="canonical" href="{SITE}{DOMAIN_PATH}/{pref_slug}.html">
@@ -286,7 +286,7 @@ def main():
       <span class="meta">序 · 表</span>
     </div>
     <h1>御制大明律序 · 进大明律表</h1>
-    <div class="meta">大明律 · 集思阁</div>
+    <div class="meta">大明律 · 汉人小栈</div>
     <div class="article-body">
 {body}
     </div>
